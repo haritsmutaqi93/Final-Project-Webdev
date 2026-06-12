@@ -1,0 +1,24 @@
+/* Mengatur font utama global */
+body { 
+    font-family: 'Plus Jakarta Sans', sans-serif; 
+}
+
+/* Variabel warna kustom untuk identitas brand Arenangor */
+:root {
+    --brand-blue: #003399;
+    --brand-neon: #CCFF00;
+    --brand-dark: #0A0F1D;
+}
+
+/* Utilitas class warna kustom */
+.bg-brandBlue { background-color: var(--brand-blue); }
+.text-brandBlue { color: var(--brand-blue); }
+.border-brandBlue { border-color: var(--brand-blue); }
+.focus\:border-brandBlue:focus { border-color: var(--brand-blue); }
+
+.bg-brandNeon { background-color: var(--brand-neon); }
+.text-brandNeon { color: var(--brand-neon); }
+.border-brandNeon { border-color: var(--brand-neon); }
+
+.bg-brandDark { background-color: var(--brand-dark); }
+.text-brandDark { color: var(--brand-dark); }
